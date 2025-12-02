@@ -1,0 +1,5 @@
+{
+  "name": "PID Controller Interactive Demo",
+  "description": "An interactive simulation of a PID controller controlling a physical system. Visualize P, I, and D effects in real-time with AI-powered analysis.",
+  "requestFramePermissions": []
+}
